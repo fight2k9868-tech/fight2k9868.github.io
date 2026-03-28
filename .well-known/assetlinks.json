@@ -1,0 +1,9 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.cnc.taperpro",
+    "sha256_cert_fingerprints":
+    ["62:6B:AE:5D:B0:36:24:91:28:5B:9A:56:D2:9E:74:01:3B:6B:71:39:00:9B:3C:0E:B2:70:0E:FE:64:AC:C5:ED"]
+  }
+}]
